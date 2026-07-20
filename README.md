@@ -47,11 +47,28 @@ cp -r cn-market-research-engine/cn-market-research-engine ~/.claude/skills/
 
 ## 怎么用
 
-直接说人话即可,例如:
+三种用法,按你用的工具选:
+
+**1. Claude Code(推荐)**
+
+把整个 skill 文件夹放进 `~/.claude/skills/`(或项目内的 `.claude/skills/`),重启会话后直接说"帮我调研XX赛道 / XX竞品分析"即可自动触发,**不需要任何额外提示词**;也可以显式说"用中文市场研究引擎分析XX"。
+
+**2. claude.ai 网页版**
+
+在设置里上传 Skill(把本 skill 文件夹 zip 打包后上传),之后同样在对话里直接提研究需求即可触发。
+
+**3. 其他 AI 工具(无 skill 机制的)**
+
+把 `SKILL.md` 全文作为系统提示词或首条消息粘贴进去,再提你的研究需求。
+
+**开场白示例**(直接说人话即可):
+
+> "我想调研香氛赛道的买手店模式能不能做,预算 X 万,我的资源是 XX——请按引擎跑,交付一页纸结论+完整报告"
+
 - "帮我扒一下中文播客赛道,头部是谁、怎么赚钱、我有没有机会"
 - "做个新中式茶饮的竞品和市场分析,要能拿来定位"
 
-Claude 会先和你确认**目的 + 交付物**,然后走引擎六步,产出带证据等级的结论。
+Claude 会先和你确认**目的 + 交付物**,然后走引擎七步,产出头版"1+1+1 结论区"+ 带证据等级的完整报告。
 
 完整方法见 [`cn-market-research-engine/SKILL.md`](cn-market-research-engine/SKILL.md);输出长什么样见 [`examples/sample-output.md`](examples/sample-output.md)。
 
@@ -69,4 +86,4 @@ Claude 会先和你确认**目的 + 交付物**,然后走引擎六步,产出带�
 
 MIT — 见 [LICENSE](LICENSE)。欢迎 fork、加你自己的赛道包。
 
-> v1,从实战沉淀、持续迭代。是默认起手式,不是教条。
+> v1.7,从实战沉淀、持续迭代。是默认起手式,不是教条。
